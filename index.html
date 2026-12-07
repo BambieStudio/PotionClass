@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Potions Class</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Cinzel:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <div id="hud">
+    <button id="lang" title="Language">EN</button>
+    <div id="candle" data-asset="candle"></div>
+    <button id="scrollBtn" data-asset="scroll"></button>
+  </div>
+
+  <section id="title" class="screen active">
+    <div class="bg" data-asset="bgTitle"></div>
+    <h1 data-t="title"></h1>
+    <p class="sub" data-t="subtitle"></p>
+    <button class="main" data-go="class" data-t="enter"></button>
+  </section>
+
+  <section id="class" class="screen">
+    <div class="bg" data-asset="bgClass"></div>
+    <div class="prof" data-asset="professor"></div>
+    <div class="dialog"><p data-t="intro"></p>
+      <button class="main" data-go="prep" data-t="start"></button></div>
+  </section>
+
+  <section id="prep" class="screen">
+    <div class="bg" data-asset="bgTable"></div>
+    <p class="phase" data-t="prepTitle"></p>
+    <div class="stage" id="prepStage"></div>
+  </section>
+
+  <section id="assembly" class="screen">
+    <div class="bg" data-asset="bgTable"></div>
+    <p class="phase" data-t="assemblyTitle"></p>
+    <div class="stage" id="assemblyStage"></div>
+  </section>
+
+  <section id="result" class="screen">
+    <div class="bg" data-asset="bgClass"></div>
+    <div class="prof" data-asset="professorHappy"></div>
+    <div id="potion"></div>
+    <div id="stars"></div>
+    <div class="dialog"><p id="verdict"></p>
+      <button class="main" data-go="title" data-t="again"></button></div>
+  </section>
+
+  <div id="parchment" class="hidden"><div class="paper"><p id="riddle"></p></div></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
