@@ -1,1 +1,31 @@
-
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>L’Apothicaire de Beauxbâtons</title>
+<meta name="claude:search" content="Jeu mobile vertical de préparation de potions dans une école de magie. Des élèves malades viennent au comptoir : on prépare les ingrédients (broyer, couper, laver), on les verse dans le chaudron, on remue et on embouteille. Ambiance bleue et dorée, type jeu de cuisine.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+ <div id="scene">
+  <div id="bg"></div>
+  <div id="hud"><span class="coin" id="coin"></span><div id="pat"><i></i></div><button id="mute"></button><button id="book"></button></div>
+  <div id="bubble"></div>
+  <div id="wrap">
+   <div id="student"></div>
+   <div id="counter"></div>
+   <div id="potbox"><div id="liq"></div></div>
+   <div id="msg"></div>
+  </div>
+ </div>
+ <div id="panel"><div id="rec"></div><div id="row"><div id="hand"></div><div id="bin"></div></div><div id="shelf"></div></div>
+ <div class="ov" id="title"><div id="langs"><button class="lg" data-l="fr">FR</button><button class="lg" data-l="en">EN</button></div><h1 id="tTitle"></h1><p id="tIntro"></p><button class="btn" id="go"></button></div>
+ <div class="ov hide" id="recipe"><div class="paper" id="paper"></div><button class="btn" id="closeBook"></button></div>
+ <div class="ov hide" id="end"><h1 id="endT"></h1><div id="stars"></div><p id="endtxt"></p><button class="btn" id="again"></button><button class="btn sec" id="menu"></button></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
